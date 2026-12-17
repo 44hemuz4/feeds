@@ -8,9 +8,10 @@
 			<currency id="RUR" rate="1" plus="0"/>
 		</currencies>
 		<categories>
-			<category id="44">Мебель</category>
-			<category id="190">Свет</category>
-			<category id="214">Дача и сад1</category>
+			<category id="491">Мебель для дома</category>
+			<category id="44" parentId="491">Мебель</category>
+			<category id="190" parentId="491">Свет</category>
+			<category id="214" parentId="491">Дача и сад1</category>
 			<category id="63" parentId="62">Кровати с балдахином</category>
 			<category id="64" parentId="62">Кровати с мягким изголовьем</category>
 			<category id="65" parentId="62">Кровати с подъемным механизмом</category>
@@ -249,7 +250,7 @@
 			<category id="60" parentId="49">Модульные диваны</category>
 		</categories>
 		<warehouses>
-			<warehouse id="1">Мебелик</warehouse>
+			<warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">Мебелик</warehouse>
 		</warehouses>
 		<offers>
 			<offer id="4607130882252" available="true">
@@ -305,7 +306,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">металлик/ средне-коричневый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4607130882849" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/berzhe-1</url>
 				<price>17063</price>
@@ -354,7 +355,7 @@
 				<param name="Материал каркаса">МДФ, Бук</param>
 				<param name="Цвет">Средне-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4607130886236" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/ovaciya-m</url>
 				<price>22214</price>
@@ -404,7 +405,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Шпон дуба</param>
 				<param name="Цвет">Темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4607130880173" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-11</url>
 				<price>7619</price>
@@ -451,7 +452,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">76</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">76</warehouse></stock></offer>
 			<offer id="4607130889411" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>10996</price>
@@ -491,7 +492,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4607130110720" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3461</price>
@@ -534,7 +535,7 @@
 				<param name="Материал каркаса">МДФ, Дерево</param>
 				<param name="Цвет">Слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4607130883150" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>5879</price>
@@ -569,7 +570,7 @@
 				<param name="Материал каркаса">Бук, ХДФ, Зеркало</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4607130881552" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/graciya-m</url>
 				<price>15947</price>
@@ -614,7 +615,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Шпон дуба</param>
 				<param name="Цвет">Темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4607130882313" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-1</url>
 				<price>2384</price>
@@ -650,7 +651,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Золото</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">83</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">83</warehouse></stock></offer>
 			<offer id="4607130882658" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/d-1</url>
 				<price>10208</price>
@@ -694,7 +695,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">золото/ слоновая кость</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">64</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">64</warehouse></stock></offer>
 			<offer id="4607130882795" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/d-4</url>
 				<price>12033</price>
@@ -744,7 +745,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">металлик/ венге</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">32</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">32</warehouse></stock></offer>
 			<offer id="2000003753925" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>8093</price>
@@ -781,7 +782,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">Орех</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">40</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">40</warehouse></stock></offer>
 			<offer id="2000003753932" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>8093</price>
@@ -818,7 +819,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4607130884546" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/v-12n</url>
 				<price>9836</price>
@@ -856,7 +857,7 @@
 				<param name="Материал каркаса">Берёза</param>
 				<param name="Цвет">Темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">75</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">75</warehouse></stock></offer>
 			<offer id="4607130882214" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/d-1</url>
 				<price>9904</price>
@@ -894,7 +895,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">металлик/ средне-коричневый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">73</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">73</warehouse></stock></offer>
 			<offer id="4607130880319" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-10</url>
 				<price>2696</price>
@@ -938,7 +939,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Золото</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">50</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">50</warehouse></stock></offer>
 			<offer id="4607130882375" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-6</url>
 				<price>3440</price>
@@ -986,7 +987,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">76</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">76</warehouse></stock></offer>
 			<offer id="4607130115268" available="true">
 				<price>10656</price>
 				<currencyId>RUR</currencyId>
@@ -1023,7 +1024,7 @@
 				<param name="Материал каркаса">Берёза</param>
 				<param name="Цвет">Белый ясень</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">78</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">78</warehouse></stock></offer>
 			<offer id="4610151410595" available="true">
 				<price>9836</price>
 				<currencyId>RUR</currencyId>
@@ -1057,7 +1058,7 @@
 				<param name="Материал каркаса">Берёза</param>
 				<param name="Цвет">Чёрный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">25</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">25</warehouse></stock></offer>
 			<offer id="4607130881682" available="true">
 				<url>https://mebelik.ru/podstavka-berzhe-12</url>
 				<price>18320</price>
@@ -1097,7 +1098,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4607130889732" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-21n</url>
 				<price>5293</price>
@@ -1139,7 +1140,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">Слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4607130889718" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-22n</url>
 				<price>6519</price>
@@ -1180,7 +1181,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">Слоновая_кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4607130884157" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/piko-23</url>
 				<price>10817</price>
@@ -1229,7 +1230,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">55</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">55</warehouse></stock></offer>
 			<offer id="4607130887264" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-1</url>
 				<price>2980</price>
@@ -1266,7 +1267,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">141</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">141</warehouse></stock></offer>
 			<offer id="4607130887271" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-1</url>
 				<price>2980</price>
@@ -1307,7 +1308,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">101</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">101</warehouse></stock></offer>
 			<offer id="4607130887394" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-4</url>
 				<price>3092</price>
@@ -1355,7 +1356,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Хром</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">448</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">448</warehouse></stock></offer>
 			<offer id="4607130887387" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-4</url>
 				<price>3092</price>
@@ -1405,7 +1406,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">165</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">165</warehouse></stock></offer>
 			<offer id="4607130887370" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-16</url>
 				<price>3100</price>
@@ -1451,7 +1452,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">63</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">63</warehouse></stock></offer>
 			<offer id="4607130882054" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/galant-321</url>
 				<price>7306</price>
@@ -1498,7 +1499,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">металлик/венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">25</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">25</warehouse></stock></offer>
 			<offer id="4607130882122" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/galant-340</url>
 				<price>8197</price>
@@ -1547,7 +1548,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4607130885307" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-4</url>
 				<price>11857</price>
@@ -1595,7 +1596,7 @@
 				<param unit="месяцев" name="Гарантия">12</param>
 				<param name="Материал каркаса">Стекло, Металл</param>
 				<param name="Цвет">Металлик</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4607130883716" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rille-445</url>
 				<price>13734</price>
@@ -1633,7 +1634,7 @@
 				<param name="Материал каркаса">Стекло, Бук</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="4607130884553" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/v-12n</url>
 				<price>9836</price>
@@ -1673,7 +1674,7 @@
 				<param name="Материал каркаса">Берёза</param>
 				<param name="Цвет">Светло-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">154</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">154</warehouse></stock></offer>
 			<offer id="4607130886618" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/galant-333</url>
 				<price>8119</price>
@@ -1720,7 +1721,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">Темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">26</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">26</warehouse></stock></offer>
 			<offer id="4607130888186" available="true">
 				<url>https://mebelik.ru/zerkalo-nastennoe-v-61n</url>
 				<price>6105</price>
@@ -1760,7 +1761,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">венге/серебро</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4607130886922" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>25697</price>
@@ -1803,7 +1804,7 @@
 				<param name="Материал каркаса">Бук, МДФ</param>
 				<param name="Цвет">Темно-коричневый_Патина</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4607130887448" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/piko-26</url>
 				<price>5336</price>
@@ -1853,7 +1854,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">29</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">29</warehouse></stock></offer>
 			<offer id="4607130887455" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/piko-26</url>
 				<price>5336</price>
@@ -1901,7 +1902,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">48</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">48</warehouse></stock></offer>
 			<offer id="4607130883068" available="true">
 				<url>https://mebelik.ru/konsol-berzhe-21</url>
 				<price>22572</price>
@@ -1944,7 +1945,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">белый ясень</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4607130880067" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-3</url>
 				<price>2653</price>
@@ -1987,7 +1988,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">84</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">84</warehouse></stock></offer>
 			<offer id="4607130880272" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-13</url>
 				<price>5498</price>
@@ -2030,7 +2031,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">24</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">24</warehouse></stock></offer>
 			<offer id="4607130889824" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-21n</url>
 				<price>5293</price>
@@ -2072,7 +2073,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">средне-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">34</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">34</warehouse></stock></offer>
 			<offer id="4607130889831" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-21n</url>
 				<price>5293</price>
@@ -2115,7 +2116,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">34</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">34</warehouse></stock></offer>
 			<offer id="4607130888056" available="true">
 				<url>https://mebelik.ru/konsol-v-91n</url>
 				<price>33148</price>
@@ -2158,7 +2159,7 @@
 				<param name="Материал каркаса">Бук, МДФ</param>
 				<param name="Цвет">белый ясень/золото</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4607130886663" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/d-10</url>
 				<price>7397</price>
@@ -2201,7 +2202,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">металлик/ темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">25</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">25</warehouse></stock></offer>
 			<offer id="4607130882382" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-9-na-kolesah</url>
 				<price>6757</price>
@@ -2247,7 +2248,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">64</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">64</warehouse></stock></offer>
 			<offer id="4607130885321" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-5</url>
 				<price>5910</price>
@@ -2283,7 +2284,7 @@
 				<param name="Материал каркаса">Стекло, Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4607130880050" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-3</url>
 				<price>2653</price>
@@ -2326,7 +2327,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">88</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">88</warehouse></stock></offer>
 			<offer id="4607130880197" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-11</url>
 				<price>7619</price>
@@ -2379,7 +2380,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">41</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">41</warehouse></stock></offer>
 			<offer id="4607130882191" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/d-2</url>
 				<price>11210</price>
@@ -2421,7 +2422,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">металлик/ средне-коричневый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4607130882788" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/berzhe-3s-na-kolesah</url>
 				<price>18741</price>
@@ -2469,7 +2470,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">Темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4607130882368" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-6</url>
 				<price>3440</price>
@@ -2519,7 +2520,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">84</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">84</warehouse></stock></offer>
 			<offer id="4607130881675" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-4</url>
 				<price>3092</price>
@@ -2567,7 +2568,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">155</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">155</warehouse></stock></offer>
 			<offer id="2000000023526" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>10569</price>
@@ -2604,7 +2605,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">Бежевый</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">48</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">48</warehouse></stock></offer>
 			<offer id="4607130885772" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3963</price>
@@ -2642,7 +2643,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет"> металлик/белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">29</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">29</warehouse></stock></offer>
 			<offer id="4607130885802" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>4607</price>
@@ -2682,7 +2683,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">Белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">28</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">28</warehouse></stock></offer>
 			<offer id="4607130886175" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3898</price>
@@ -2722,7 +2723,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">Белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">30</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">30</warehouse></stock></offer>
 			<offer id="4610151410021" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3461</price>
@@ -2765,7 +2766,7 @@
 				<param name="Материал каркаса">МДФ, Дерево</param>
 				<param name="Цвет">Белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4610151410038" available="true">
 				<price>3875</price>
 				<currencyId>RUR</currencyId>
@@ -2810,7 +2811,7 @@
 				<param name="Материал каркаса">Бук, МДФ</param>
 				<param name="Цвет">Белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4610151410120" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>11215</price>
@@ -2846,7 +2847,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">орех, Маркус венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4610151410137" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>12167</price>
@@ -2881,7 +2882,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">белый/серебро, Маркус серебро</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">63</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">63</warehouse></stock></offer>
 			<offer id="4610151410403" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3289</price>
@@ -2924,7 +2925,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">Белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">27</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">27</warehouse></stock></offer>
 			<offer id="4610151411073" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-21n</url>
 				<price>5960</price>
@@ -2966,7 +2967,7 @@
 				<param name="Материал каркаса">Бук, МДФ</param>
 				<param name="Цвет">серый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">21</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">21</warehouse></stock></offer>
 			<offer id="4610151411103" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-22n</url>
 				<price>6519</price>
@@ -3007,7 +3008,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">Серый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4610151413305" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/ovaciya-m</url>
 				<price>22214</price>
@@ -3044,7 +3045,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Шпон дуба</param>
 				<param name="Цвет">Темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4610151413329" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/ovaciya-s</url>
 				<price>22214</price>
@@ -3085,7 +3086,7 @@
 				<param name="Материал каркаса">Бук, Стекло, МДФ</param>
 				<param name="Цвет">слоновая кость/золото</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">27</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">27</warehouse></stock></offer>
 			<offer id="4607130885154" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rober-3m</url>
 				<price>8612</price>
@@ -3125,7 +3126,7 @@
 				<param name="Материал каркаса">Стекло, Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="4610151415095" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>12167</price>
@@ -3166,7 +3167,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">белый/серебро, Атина серебро</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">40</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">40</warehouse></stock></offer>
 			<offer id="4610151415231" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>11215</price>
@@ -3205,7 +3206,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">орех, Атина золотой</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">88</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">88</warehouse></stock></offer>
 			<offer id="4610151415248" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>12167</price>
@@ -3241,7 +3242,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">слоновая кость/золото, Атина ваниль</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4610151415699" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>12802</price>
@@ -3281,7 +3282,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">слоновая кость/золото, Яра даймонд</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">29</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">29</warehouse></stock></offer>
 			<offer id="4610151415330" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/boss-5</url>
 				<price>3918</price>
@@ -3322,7 +3323,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">черный/шимо</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">75</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">75</warehouse></stock></offer>
 			<offer id="4610151415507" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>10953</price>
@@ -3369,7 +3370,7 @@
 				<param name="Материал каркаса">Стекло, Металл</param>
 				<param name="Цвет">металлик/дуб дымчатый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4610151415521" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>10953</price>
@@ -3410,7 +3411,7 @@
 				<param name="Материал каркаса">Стекло, МДФ, Металл</param>
 				<param name="Цвет">черный/венге</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4610151415545" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>10953</price>
@@ -3453,7 +3454,7 @@
 				<param name="Материал каркаса">Стекло, МДФ, Металл</param>
 				<param name="Цвет">черный/дуб крымский состаренный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4610151415613" available="true">
 				<price>7001</price>
 				<currencyId>RUR</currencyId>
@@ -3491,7 +3492,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">Слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4610151415620" available="true">
 				<price>7001</price>
 				<currencyId>RUR</currencyId>
@@ -3528,7 +3529,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">Серый графит</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4610151415972" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>10953</price>
@@ -3575,7 +3576,7 @@
 				<param name="Материал каркаса">Стекло, МДФ, Металл</param>
 				<param name="Цвет">золото/слоновая кость/прозрачное</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4610151415989" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>10953</price>
@@ -3616,7 +3617,7 @@
 				<param name="Материал каркаса">Стекло, МДФ, Металл</param>
 				<param name="Цвет">черный/венге/тонированное</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">25</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">25</warehouse></stock></offer>
 			<offer id="4610151416139" available="true">
 				<price>4134</price>
 				<currencyId>RUR</currencyId>
@@ -3656,7 +3657,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">Серый графит</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4610151416306" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/graciya-s</url>
 				<price>16104</price>
@@ -3706,7 +3707,7 @@
 				<param name="Материал каркаса">МДФ, Шпон, Бук</param>
 				<param name="Цвет">Темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="4610151416351" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3963</price>
@@ -3747,7 +3748,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">металлик/дуб крымский состаренный </param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">26</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">26</warehouse></stock></offer>
 			<offer id="4610151416375" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>4607</price>
@@ -3787,7 +3788,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет"> металлик/дуб крымский состаренный </param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4610151416382" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3119</price>
@@ -3832,7 +3833,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет"> металлик/дуб дымчатый </param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">23</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">23</warehouse></stock></offer>
 			<offer id="4610151413770" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3898</price>
@@ -3874,7 +3875,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">дуб крымский состаренный </param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">20</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">20</warehouse></stock></offer>
 			<offer id="4610151416696" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/d-10</url>
 				<price>7397</price>
@@ -3915,7 +3916,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">металлик/ серый графит</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">23</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">23</warehouse></stock></offer>
 			<offer id="4610151416719" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/galant-340</url>
 				<price>8197</price>
@@ -3962,7 +3963,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">серый графит</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4610151417013" available="true">
 				<price>13518</price>
 				<currencyId>RUR</currencyId>
@@ -4002,7 +4003,7 @@
 				<param name="Материал каркаса">Массив, ППУ</param>
 				<param name="Цвет">серый,венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4610151416900" available="true">
 				<price>5780</price>
 				<currencyId>RUR</currencyId>
@@ -4037,7 +4038,7 @@
 				<param name="Материал каркаса">Массив</param>
 				<param name="Цвет">Орех</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">26</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">26</warehouse></stock></offer>
 			<offer id="4610151416863" available="true">
 				<price>5780</price>
 				<currencyId>RUR</currencyId>
@@ -4072,7 +4073,7 @@
 				<param name="Материал каркаса">Массив</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4610151417846" available="true">
 				<price>6260</price>
 				<currencyId>RUR</currencyId>
@@ -4115,7 +4116,7 @@
 				<param name="Материал каркаса">Массив</param>
 				<param name="Цвет">Лак</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4610151417693" available="true">
 				<price>5824</price>
 				<currencyId>RUR</currencyId>
@@ -4154,7 +4155,7 @@
 				<param name="Материал каркаса">Массив</param>
 				<param name="Цвет">лак прозрачный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4610151417655" available="true">
 				<price>5824</price>
 				<currencyId>RUR</currencyId>
@@ -4192,7 +4193,7 @@
 				<param name="Материал каркаса">Массив</param>
 				<param name="Цвет">бук</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">28</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">28</warehouse></stock></offer>
 			<offer id="4610151417709" available="true">
 				<price>5824</price>
 				<currencyId>RUR</currencyId>
@@ -4235,7 +4236,7 @@
 				<param name="Материал каркаса">Массив</param>
 				<param name="Цвет">орех</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4687204284380" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>12756</price>
@@ -4279,7 +4280,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">Орех</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4610151418324" available="true">
 				<price>7855</price>
 				<currencyId>RUR</currencyId>
@@ -4330,7 +4331,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">белый/бук</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">33</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">33</warehouse></stock></offer>
 			<offer id="4610151418621" available="true">
 				<price>11337</price>
 				<currencyId>RUR</currencyId>
@@ -4369,7 +4370,7 @@
 				<param name="Материал каркаса">Массив</param>
 				<param name="Цвет">бук</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4610151418706" available="true">
 				<price>5610</price>
 				<currencyId>RUR</currencyId>
@@ -4416,7 +4417,7 @@
 				<param unit="месяцев" name="Гарантия">12</param>
 				<param name="Материал каркаса">Массив</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">155</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">155</warehouse></stock></offer>
 			<offer id="4610151418737" available="true">
 				<price>6082</price>
 				<currencyId>RUR</currencyId>
@@ -4462,7 +4463,7 @@
 				<param unit="месяцев" name="Гарантия">12</param>
 				<param name="Материал каркаса">Массив</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">33</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">33</warehouse></stock></offer>
 			<offer id="4610151418874" available="true">
 				<price>8751</price>
 				<currencyId>RUR</currencyId>
@@ -4503,7 +4504,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">черный/средне-коричневый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">36</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">36</warehouse></stock></offer>
 			<offer id="4610151419017" available="true">
 				<price>6213</price>
 				<currencyId>RUR</currencyId>
@@ -4548,7 +4549,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">серый графит</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4610151419024" available="true">
 				<price>6213</price>
 				<currencyId>RUR</currencyId>
@@ -4588,7 +4589,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4610151419079" available="true">
 				<price>7855</price>
 				<currencyId>RUR</currencyId>
@@ -4639,7 +4640,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">венге/венге</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">32</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">32</warehouse></stock></offer>
 			<offer id="4610151419086" available="true">
 				<price>7855</price>
 				<currencyId>RUR</currencyId>
@@ -4685,7 +4686,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">белый/бук</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">44</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">44</warehouse></stock></offer>
 			<offer id="4610151419093" available="true">
 				<price>7855</price>
 				<currencyId>RUR</currencyId>
@@ -4740,7 +4741,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">серый бетон/бук</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4610151419277" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>22430</price>
@@ -4780,7 +4781,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">орех, Маркус венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4610151419321" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>22430</price>
@@ -4820,7 +4821,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">орех, Атина золотой</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4610151419420" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-1</url>
 				<price>1709</price>
@@ -4862,7 +4863,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">237</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">237</warehouse></stock></offer>
 			<offer id="4610151419437" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-1</url>
 				<price>1709</price>
@@ -4908,7 +4909,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">99</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">99</warehouse></stock></offer>
 			<offer id="4610151419444" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-1</url>
 				<price>1709</price>
@@ -4952,7 +4953,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">167</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">167</warehouse></stock></offer>
 			<offer id="4610151419611" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>21372</price>
@@ -4987,7 +4988,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">орех, капучино</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4610151419802" available="true">
 				<price>3867</price>
 				<currencyId>RUR</currencyId>
@@ -5025,7 +5026,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">белый/металик</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216190033" available="true">
 				<price>3952</price>
 				<currencyId>RUR</currencyId>
@@ -5064,7 +5065,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">белый/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4630216190040" available="true">
 				<price>3952</price>
 				<currencyId>RUR</currencyId>
@@ -5102,7 +5103,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб крымский состаренный/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216190057" available="true">
 				<price>3952</price>
 				<currencyId>RUR</currencyId>
@@ -5146,7 +5147,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">дуб крымский состаренный/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4630216190392" available="true">
 				<url>https://mebelik.ru/konsol-berzhe-21</url>
 				<price>18582</price>
@@ -5191,7 +5192,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4607130880517" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-21n</url>
 				<price>4774</price>
@@ -5225,7 +5226,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">средне-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">20</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">20</warehouse></stock></offer>
 			<offer id="4630216190019" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rio-5</url>
 				<price>11173</price>
@@ -5281,7 +5282,7 @@
 				<param name="Материал каркаса">МДФ, Дерево</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4630216190026" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rio-5</url>
 				<price>11173</price>
@@ -5329,7 +5330,7 @@
 				<param name="Материал каркаса">МДФ, Дерево</param>
 				<param name="Цвет">Белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="4630216190071" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-9-na-kolesah</url>
 				<price>7513</price>
@@ -5377,7 +5378,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">92</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">92</warehouse></stock></offer>
 			<offer id="4630216190125" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/zhurnalnyy-stolik-v-81</url>
 				<price>22288</price>
@@ -5425,7 +5426,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Шпон дуба</param>
 				<param name="Цвет">Белый ясень,Золото</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="2000000046440" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>8381</price>
@@ -5463,7 +5464,7 @@
 				<param name="Материал каркаса">ЛМДФ, Дерево</param>
 				<param name="Цвет">дуб американский/чёрный</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">32</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">32</warehouse></stock></offer>
 			<offer id="4630216190330" available="true">
 				<price>7865</price>
 				<currencyId>RUR</currencyId>
@@ -5504,7 +5505,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">графит темный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4630216190705" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-9-na-kolesah</url>
 				<price>7513</price>
@@ -5551,7 +5552,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">107</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">107</warehouse></stock></offer>
 			<offer id="4630216190750" available="true">
 				<price>5924</price>
 				<currencyId>RUR</currencyId>
@@ -5588,7 +5589,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">серый графит</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4630216190767" available="true">
 				<price>5924</price>
 				<currencyId>RUR</currencyId>
@@ -5632,7 +5633,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">Чёрный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4630216190774" available="true">
 				<price>5924</price>
 				<currencyId>RUR</currencyId>
@@ -5676,7 +5677,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">Слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4630216190798" available="true">
 				<url>https://mebelik.ru/podstavka-berzhe-12</url>
 				<price>17011</price>
@@ -5728,7 +5729,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">Слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216190811" available="true">
 				<url>https://mebelik.ru/podstavka-berzhe-12</url>
 				<price>13608</price>
@@ -5769,7 +5770,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">Слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216191283" available="true">
 				<price>3510</price>
 				<currencyId>RUR</currencyId>
@@ -5804,7 +5805,7 @@
 				<param unit="месяцев" name="Гарантия">12</param>
 				<param name="Материал каркаса">Массив</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216191399" available="true">
 				<price>7137</price>
 				<currencyId>RUR</currencyId>
@@ -5839,7 +5840,7 @@
 				<param name="Материал каркаса">Массив</param>
 				<param name="Цвет">венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216191405" available="true">
 				<price>7137</price>
 				<currencyId>RUR</currencyId>
@@ -5875,7 +5876,7 @@
 				<param unit="месяцев" name="Гарантия">12</param>
 				<param name="Материал каркаса">Массив</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216191429" available="true">
 				<price>7137</price>
 				<currencyId>RUR</currencyId>
@@ -5911,7 +5912,7 @@
 				<param name="Материал каркаса">Массив</param>
 				<param name="Цвет">снег</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216191603" available="true">
 				<price>7855</price>
 				<currencyId>RUR</currencyId>
@@ -5961,7 +5962,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет"> венге/венге</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">32</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">32</warehouse></stock></offer>
 			<offer id="4630216191634" available="true">
 				<price>3933</price>
 				<currencyId>RUR</currencyId>
@@ -6013,7 +6014,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">белый/бук</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216191641" available="true">
 				<price>3933</price>
 				<currencyId>RUR</currencyId>
@@ -6062,7 +6063,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">белый/бук</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="2100519000008" available="true">
 				<price>8631</price>
 				<currencyId>RUR</currencyId>
@@ -6113,7 +6114,7 @@
 				<param name="Материал каркаса">МДФ, Шпон</param>
 				<param name="Цвет">орех</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="2100528000006" available="true">
 				<price>7836</price>
 				<currencyId>RUR</currencyId>
@@ -6161,7 +6162,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">молочный дуб</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="2100488000009" available="true">
 				<price>16901</price>
 				<currencyId>RUR</currencyId>
@@ -6196,7 +6197,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">молочный дуб</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="2102082000003" available="true">
 				<price>32556</price>
 				<currencyId>RUR</currencyId>
@@ -6242,7 +6243,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">дуб шампань</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">23</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">23</warehouse></stock></offer>
 			<offer id="2102106000002" available="true">
 				<price>32556</price>
 				<currencyId>RUR</currencyId>
@@ -6286,7 +6287,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">молочный дуб</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="2102042000005" available="true">
 				<price>32556</price>
 				<currencyId>RUR</currencyId>
@@ -6333,7 +6334,7 @@
 				<param name="Материал каркаса">МДФ, Шпон</param>
 				<param name="Цвет">орех</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="2100665000006" available="true">
 				<price>13869</price>
 				<currencyId>RUR</currencyId>
@@ -6370,7 +6371,7 @@
 				<param name="Материал каркаса">МДФ, Шпон</param>
 				<param name="Цвет">орех </param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="2100684000001" available="true">
 				<price>8828</price>
 				<currencyId>RUR</currencyId>
@@ -6406,7 +6407,7 @@
 				<param name="Материал каркаса">МДФ, Шпон</param>
 				<param name="Цвет">орех</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">82</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">82</warehouse></stock></offer>
 			<offer id="2100680000005" available="true">
 				<price>8828</price>
 				<currencyId>RUR</currencyId>
@@ -6450,7 +6451,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">дуб шампань</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">59</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">59</warehouse></stock></offer>
 			<offer id="2100683000002" available="true">
 				<price>8828</price>
 				<currencyId>RUR</currencyId>
@@ -6492,7 +6493,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">молочный дуб</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="2000000053837" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>7793</price>
@@ -6530,7 +6531,7 @@
 				<param name="Материал каркаса">ЛМДФ, Дерево</param>
 				<param name="Цвет">акация</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">63</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">63</warehouse></stock></offer>
 			<offer id="4630216191719" available="true">
 				<price>7336</price>
 				<currencyId>RUR</currencyId>
@@ -6575,7 +6576,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">36</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">36</warehouse></stock></offer>
 			<offer id="4630216191726" available="true">
 				<price>7336</price>
 				<currencyId>RUR</currencyId>
@@ -6627,7 +6628,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">25</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">25</warehouse></stock></offer>
 			<offer id="4630216191733" available="true">
 				<price>7336</price>
 				<currencyId>RUR</currencyId>
@@ -6678,7 +6679,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">графит темный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">23</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">23</warehouse></stock></offer>
 			<offer id="4630216191870" available="true">
 				<url>https://mebelik.ru/berzhe-24-105</url>
 				<price>4815</price>
@@ -6719,7 +6720,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4630216191887" available="true">
 				<url>https://mebelik.ru/berzhe-24-105</url>
 				<price>6022</price>
@@ -6761,7 +6762,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4630216191894" available="true">
 				<url>https://mebelik.ru/berzhe-23</url>
 				<price>7329</price>
@@ -6812,7 +6813,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="4630216191900" available="true">
 				<url>https://mebelik.ru/berzhe-23</url>
 				<price>7329</price>
@@ -6857,7 +6858,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">слоновая кость </param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">27</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">27</warehouse></stock></offer>
 			<offer id="4630216192211" available="true">
 				<price>7336</price>
 				<currencyId>RUR</currencyId>
@@ -6908,7 +6909,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">дуб крафт золотой</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">27</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">27</warehouse></stock></offer>
 			<offer id="4630216192297" available="true">
 				<price>7336</price>
 				<currencyId>RUR</currencyId>
@@ -6957,7 +6958,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">дуб крафт белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">34</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">34</warehouse></stock></offer>
 			<offer id="4630216192235" available="true">
 				<price>7865</price>
 				<currencyId>RUR</currencyId>
@@ -7000,7 +7001,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">дуб крафт золотой</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4690654040444" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3700</price>
@@ -7035,7 +7036,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">рогожка 82/82/белый муар</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="2000000051918" available="true">
 				<price>4862</price>
 				<currencyId>RUR</currencyId>
@@ -7073,7 +7074,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб жемчужный/черный </param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="2000000051888" available="true">
 				<price>4862</price>
 				<currencyId>RUR</currencyId>
@@ -7117,7 +7118,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб янтарный/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">23</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">23</warehouse></stock></offer>
 			<offer id="2000000051901" available="true">
 				<price>4587</price>
 				<currencyId>RUR</currencyId>
@@ -7155,7 +7156,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб американский/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">25</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">25</warehouse></stock></offer>
 			<offer id="4630216192570" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/galant-333</url>
 				<price>8119</price>
@@ -7204,7 +7205,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">металлик/слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">23</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">23</warehouse></stock></offer>
 			<offer id="4630216192563" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/galant-321</url>
 				<price>7306</price>
@@ -7249,7 +7250,7 @@
 				<param name="Материал каркаса">Дерево, МДФ, металл</param>
 				<param name="Цвет">металлик/белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">29</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">29</warehouse></stock></offer>
 			<offer id="4630216192600" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/d-2</url>
 				<price>11210</price>
@@ -7290,7 +7291,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">металлик/ белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4630216192556" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>21372</price>
@@ -7326,7 +7327,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">генезис стиль</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216192624" available="true">
 				<price>10903</price>
 				<currencyId>RUR</currencyId>
@@ -7373,7 +7374,7 @@
 				<param name="Материал каркаса">МДФ, пленка, металл</param>
 				<param name="Цвет">орех гикори grey/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4630216192686" available="true">
 				<price>8398</price>
 				<currencyId>RUR</currencyId>
@@ -7420,7 +7421,7 @@
 				<param name="Материал каркаса">МДФ, Шпон</param>
 				<param name="Цвет">венге/венге</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">35</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">35</warehouse></stock></offer>
 			<offer id="4630216192662" available="true">
 				<price>9264</price>
 				<currencyId>RUR</currencyId>
@@ -7471,7 +7472,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">дуб крымский состаренный/черный</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4630216192655" available="true">
 				<price>9264</price>
 				<currencyId>RUR</currencyId>
@@ -7520,7 +7521,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">дуб дымчатый/черный</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216192822" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/piko-26</url>
 				<price>2852</price>
@@ -7569,7 +7570,7 @@
 				<param unit="месяцев" name="Гарантия">12</param>
 				<param name="Материал каркаса">Металл</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">38</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">38</warehouse></stock></offer>
 			<offer id="4630216192792" available="true">
 				<price>10610</price>
 				<currencyId>RUR</currencyId>
@@ -7619,7 +7620,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">дуб крымский состаренный/эбеновое дерево</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">34</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">34</warehouse></stock></offer>
 			<offer id="4630216192693" available="true">
 				<price>6999</price>
 				<currencyId>RUR</currencyId>
@@ -7667,7 +7668,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб сонома/черный </param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4630216192778" available="true">
 				<price>6999</price>
 				<currencyId>RUR</currencyId>
@@ -7713,7 +7714,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб шоле графит/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4630216192709" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>10620</price>
@@ -7753,7 +7754,7 @@
 				<param name="Материал каркаса">Берёза</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216192754" available="true">
 				<price>4153</price>
 				<currencyId>RUR</currencyId>
@@ -7803,7 +7804,7 @@
 				<param unit="месяцев" name="Гарантия">12</param>
 				<param name="Материал каркаса">Массив</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">64</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">64</warehouse></stock></offer>
 			<offer id="4607130888322" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beauty-style-25-bez-stekla</url>
 				<price>6666</price>
@@ -7858,7 +7859,7 @@
 				<param name="Материал каркаса">ДСП</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4607130111727" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beauty-style-25-bez-stekla</url>
 				<price>6666</price>
@@ -7913,7 +7914,7 @@
 				<param name="Материал каркаса">Стекло, ДСП</param>
 				<param name="Цвет">венге</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4607130888292" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/kostyumnaya-veshalka-v-70</url>
 				<price>11278</price>
@@ -7964,7 +7965,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">венге/серебро</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">26</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">26</warehouse></stock></offer>
 			<offer id="4607130888285" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/kostyumnaya-veshalka-v-70</url>
 				<price>11278</price>
@@ -8015,7 +8016,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">белый ясень/золото</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">24</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">24</warehouse></stock></offer>
 			<offer id="4607130888308" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/kostyumnaya-veshalka-v-70</url>
 				<price>11278</price>
@@ -8078,7 +8079,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">темно-коричневый/патина</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">45</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">45</warehouse></stock></offer>
 			<offer id="4630216192907" available="true">
 				<price>22499</price>
 				<currencyId>RUR</currencyId>
@@ -8113,7 +8114,7 @@
 				<param name="Материал каркаса">Массив, ППУ</param>
 				<param name="Цвет">катания дасти blue, каркас лак</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216192921" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-10</url>
 				<price>3371</price>
@@ -8153,7 +8154,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">60</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">60</warehouse></stock></offer>
 			<offer id="4630216193232" available="true">
 				<price>14932</price>
 				<currencyId>RUR</currencyId>
@@ -8215,7 +8216,7 @@
 				<param name="Материал каркаса">ЛДСП, МДФ, Металл</param>
 				<param name="Цвет">белый/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4630216193041" available="true">
 				<price>22499</price>
 				<currencyId>RUR</currencyId>
@@ -8253,7 +8254,7 @@
 				<param name="Материал каркаса">Массив, ППУ</param>
 				<param name="Цвет">барни крем, каркас лак</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4607130889534" available="true">
 				<url>https://mebelik.ru/stoly/servirovochnye-stoly/bridzh</url>
 				<price>13140</price>
@@ -8296,7 +8297,7 @@
 				<param name="Материал каркаса">Бук, ЛХДФ</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4607130889541" available="true">
 				<url>https://mebelik.ru/stoly/servirovochnye-stoly/bridzh</url>
 				<price>13140</price>
@@ -8340,7 +8341,7 @@
 				<param name="Материал каркаса">Бук, ЛХДФ</param>
 				<param name="Цвет">Слоновая_кость</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4607130889558" available="true">
 				<url>https://mebelik.ru/stoly/servirovochnye-stoly/bridzh</url>
 				<price>13140</price>
@@ -8382,7 +8383,7 @@
 				<param name="Материал каркаса">Бук, ЛХДФ</param>
 				<param name="Цвет">Средне-коричневый</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">35</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">35</warehouse></stock></offer>
 			<offer id="4630216193119" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-3</url>
 				<price>2653</price>
@@ -8425,7 +8426,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">серый бетон </param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">48</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">48</warehouse></stock></offer>
 			<offer id="4630216193133" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-6</url>
 				<price>3440</price>
@@ -8474,7 +8475,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">серый бетон</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">49</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">49</warehouse></stock></offer>
 			<offer id="4630216193140" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-16</url>
 				<price>3100</price>
@@ -8514,7 +8515,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">33</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">33</warehouse></stock></offer>
 			<offer id="4630216193164" available="true">
 				<price>7855</price>
 				<currencyId>RUR</currencyId>
@@ -8563,7 +8564,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">венге/венге</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">21</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">21</warehouse></stock></offer>
 			<offer id="4607130880128" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-10</url>
 				<price>3371</price>
@@ -8611,7 +8612,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">148</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">148</warehouse></stock></offer>
 			<offer id="4630216193539" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>14917</price>
@@ -8665,7 +8666,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">дуб крымский состаренный/серый бетон/венге</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216193461" available="true">
 				<url>https://mebelik.ru/stoly/servirovochnye-stoly/polo</url>
 				<price>12014</price>
@@ -8711,7 +8712,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">дуб сонома/эбеновое дерево/черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216193386" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/v-1n</url>
 				<price>16562</price>
@@ -8754,7 +8755,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Шпон березы</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216193416" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>8808</price>
@@ -8814,7 +8815,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">черный/черный элит</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4630216193423" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>8808</price>
@@ -8868,7 +8869,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">металлик/белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216193508" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>14537</price>
@@ -8915,7 +8916,7 @@
 				<param name="Материал каркаса">МДФ, Дерево</param>
 				<param name="Цвет">дуб крымский состаренный/венге/стекло черное</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4607130880326" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-9-na-kolesah</url>
 				<price>6757</price>
@@ -8967,7 +8968,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">102</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">102</warehouse></stock></offer>
 			<offer id="4630216193621" available="true">
 				<price>14932</price>
 				<currencyId>RUR</currencyId>
@@ -9034,7 +9035,7 @@
 				<param name="Материал каркаса">ЛДСП, МДФ, Металл</param>
 				<param name="Цвет">графит темный/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">26</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">26</warehouse></stock></offer>
 			<offer id="4630216193584" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>4107</price>
@@ -9079,7 +9080,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб дымчатый/металлик</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4630216193607" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>5880</price>
@@ -9130,7 +9131,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">орех гикори grey/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4687204286476" available="true">
 				<price>5144</price>
 				<currencyId>RUR</currencyId>
@@ -9168,7 +9169,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">зеленый/зеленый</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">31</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">31</warehouse></stock></offer>
 			<offer id="2102069000002" available="true">
 				<price>25401</price>
 				<currencyId>RUR</currencyId>
@@ -9208,7 +9209,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">дуб шампань</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4687204286469" available="true">
 				<price>5144</price>
 				<currencyId>RUR</currencyId>
@@ -9246,7 +9247,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">графит/графит</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">24</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">24</warehouse></stock></offer>
 			<offer id="4630216193737" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rille-445</url>
 				<price>11620</price>
@@ -9290,7 +9291,7 @@
 				<param name="Материал каркаса">Стекло, Шпон</param>
 				<param name="Цвет">шимо</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216193645" available="true">
 				<price>10792</price>
 				<currencyId>RUR</currencyId>
@@ -9342,7 +9343,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4630216193706" available="true">
 				<price>10792</price>
 				<currencyId>RUR</currencyId>
@@ -9391,7 +9392,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">графит темный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216193713" available="true">
 				<price>10792</price>
 				<currencyId>RUR</currencyId>
@@ -9441,7 +9442,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">дуб крафт белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">30</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">30</warehouse></stock></offer>
 			<offer id="4630216193805" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beauty-style-6</url>
 				<price>4543</price>
@@ -9470,7 +9471,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">дуб крафт золотой</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216193881" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rio-5</url>
 				<price>11173</price>
@@ -9522,7 +9523,7 @@
 				<param name="Материал каркаса">МДФ, Дерево</param>
 				<param name="Цвет">серый графит</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216193904" available="true">
 				<price>6999</price>
 				<currencyId>RUR</currencyId>
@@ -9572,7 +9573,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">торос графит софт/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4630216193942" available="true">
 				<price>16555</price>
 				<currencyId>RUR</currencyId>
@@ -9623,7 +9624,7 @@
 				<param name="Материал каркаса">ЛДСП, металл</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4630216193935" available="true">
 				<price>16555</price>
 				<currencyId>RUR</currencyId>
@@ -9671,7 +9672,7 @@
 				<param name="Материал каркаса">ЛДСП, металл</param>
 				<param name="Цвет">графит/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216193959" available="true">
 				<price>16829</price>
 				<currencyId>RUR</currencyId>
@@ -9723,7 +9724,7 @@
 				<param name="Материал каркаса">ЛДСП, металл</param>
 				<param name="Цвет">гаскон светлый пайн/крем</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">26</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">26</warehouse></stock></offer>
 			<offer id="4630216193966" available="true">
 				<price>2584</price>
 				<currencyId>RUR</currencyId>
@@ -9769,7 +9770,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">черный/торос графит софт</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">221</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">221</warehouse></stock></offer>
 			<offer id="4630216193980" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rille-445</url>
 				<price>6349</price>
@@ -9814,7 +9815,7 @@
 				<param name="Материал каркаса">Стекло, Дерево</param>
 				<param name="Цвет">черный/стекло прозрачное</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">23</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">23</warehouse></stock></offer>
 			<offer id="4630216194024" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rille-445</url>
 				<price>7386</price>
@@ -9865,7 +9866,7 @@
 				<param name="Материал каркаса">Стекло, Дерево</param>
 				<param name="Цвет">шимо/стекло прозрачное</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216194031" available="true">
 				<price>2584</price>
 				<currencyId>RUR</currencyId>
@@ -9915,7 +9916,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">черный/металлик/торос графит софт</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">41</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">41</warehouse></stock></offer>
 			<offer id="4630216194048" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>5880</price>
@@ -9967,7 +9968,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб сонома/белый</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4630216194062" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/v-1n</url>
 				<price>16562</price>
@@ -10014,7 +10015,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Шпон березы</param>
 				<param name="Цвет">венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4630216194123" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rio-5</url>
 				<price>10514</price>
@@ -10060,7 +10061,7 @@
 				<param name="Материал каркаса">Дерево</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">24</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">24</warehouse></stock></offer>
 			<offer id="4630216194130" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rio-5</url>
 				<price>10514</price>
@@ -10108,7 +10109,7 @@
 				<param name="Материал каркаса">Дерево</param>
 				<param name="Цвет">шимо</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216195830" available="true">
 				<price>2963</price>
 				<currencyId>RUR</currencyId>
@@ -10150,7 +10151,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">дуб крафт золотой</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4630216195847" available="true">
 				<price>3637</price>
 				<currencyId>RUR</currencyId>
@@ -10193,7 +10194,7 @@
 				<param name="Материал каркаса">ЛДСП</param>
 				<param name="Цвет">дуб крафт золотой</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4630216194284" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/galant-321</url>
 				<price>7998</price>
@@ -10238,7 +10239,7 @@
 				<param name="Материал каркаса">Шпон</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4630216194291" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/galant-321</url>
 				<price>7998</price>
@@ -10284,7 +10285,7 @@
 				<param name="Материал каркаса">Шпон</param>
 				<param name="Цвет">венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4630216194246" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-12</url>
 				<price>10492</price>
@@ -10332,7 +10333,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">41</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">41</warehouse></stock></offer>
 			<offer id="4630216194253" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>9337</price>
@@ -10376,7 +10377,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216194260" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>9337</price>
@@ -10420,7 +10421,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4630216194277" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>9337</price>
@@ -10464,7 +10465,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">слоновая кость</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="4630216194307" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rio-5</url>
 				<price>10514</price>
@@ -10512,7 +10513,7 @@
 				<param name="Материал каркаса">Дерево</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4607130880234" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-12</url>
 				<price>10187</price>
@@ -10559,7 +10560,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">46</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">46</warehouse></stock></offer>
 			<offer id="4630216194406" available="true">
 				<price>9264</price>
 				<currencyId>RUR</currencyId>
@@ -10610,7 +10611,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">25</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">25</warehouse></stock></offer>
 			<offer id="4630216194413" available="true">
 				<price>10610</price>
 				<currencyId>RUR</currencyId>
@@ -10661,7 +10662,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">64</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">64</warehouse></stock></offer>
 			<offer id="4630216194345" available="true">
 				<price>2584</price>
 				<currencyId>RUR</currencyId>
@@ -10708,7 +10709,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">металлик/торос графит софт</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">61</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">61</warehouse></stock></offer>
 			<offer id="4630216194420" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>8808</price>
@@ -10753,7 +10754,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">42</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">42</warehouse></stock></offer>
 			<offer id="4687204286452" available="true">
 				<price>5144</price>
 				<currencyId>RUR</currencyId>
@@ -10796,7 +10797,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">белый/белый</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">41</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">41</warehouse></stock></offer>
 			<offer id="4687206658684" available="true">
 				<price>5144</price>
 				<currencyId>RUR</currencyId>
@@ -10836,7 +10837,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">грей беж/грей беж</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">27</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">27</warehouse></stock></offer>
 			<offer id="4630216194529" available="true">
 				<price>23542</price>
 				<currencyId>RUR</currencyId>
@@ -10878,7 +10879,7 @@
 				<param name="Материал каркаса">ЛДСП, металл</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4630216194567" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>13904</price>
@@ -10929,7 +10930,7 @@
 				<param name="Материал каркаса">Дерево, МДФ, Стекло</param>
 				<param name="Цвет">дуб вотан/черный/стекло черное</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4630216194574" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>14537</price>
@@ -10980,7 +10981,7 @@
 				<param name="Материал каркаса">МДФ, Дерево</param>
 				<param name="Цвет">дуб вотан/черный/стекло черное</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216194628" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>4378</price>
@@ -11036,7 +11037,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">санд олива/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216194604" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>4853</price>
@@ -11085,7 +11086,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">24</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">24</warehouse></stock></offer>
 			<offer id="4630216195274" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>1500</price>
@@ -11140,7 +11141,7 @@
 				<param name="Материал каркаса">Дерево</param>
 				<param name="Цвет">бежевый</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">27</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">27</warehouse></stock></offer>
 			<offer id="4630216194659" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>12424</price>
@@ -11177,7 +11178,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">белый/серебро, ткань Вояж</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">36</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">36</warehouse></stock></offer>
 			<offer id="4630216194673" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>12424</price>
@@ -11213,7 +11214,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">слоновая кость/золото, ткань Basar Brown</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4687207535533" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>9668</price>
@@ -11256,7 +11257,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">латте/орех кантри</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4630216195137" available="true">
 				<price>7855</price>
 				<currencyId>RUR</currencyId>
@@ -11303,7 +11304,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">американский орех мокко/мокко</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">35</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">35</warehouse></stock></offer>
 			<offer id="4630216195069" available="true">
 				<price>7855</price>
 				<currencyId>RUR</currencyId>
@@ -11354,7 +11355,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">американский орех мокко/мокко</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">30</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">30</warehouse></stock></offer>
 			<offer id="4630216195083" available="true">
 				<price>7855</price>
 				<currencyId>RUR</currencyId>
@@ -11402,7 +11403,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">американский орех мокко/мокко</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">57</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">57</warehouse></stock></offer>
 			<offer id="4630216195090" available="true">
 				<price>8398</price>
 				<currencyId>RUR</currencyId>
@@ -11450,7 +11451,7 @@
 				<param name="Материал каркаса">МДФ, Шпон</param>
 				<param name="Цвет">американский орех мокко/средне-коричневый</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">35</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">35</warehouse></stock></offer>
 			<offer id="4630216195106" available="true">
 				<price>2584</price>
 				<currencyId>RUR</currencyId>
@@ -11500,7 +11501,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">черный/торос графит софт</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">75</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">75</warehouse></stock></offer>
 			<offer id="4630216195267" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>9928</price>
@@ -11555,7 +11556,7 @@
 				<param name="Материал каркаса">МДФ, Бук</param>
 				<param name="Цвет"> черный элит/золото/элит</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4630216195250" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>9928</price>
@@ -11615,7 +11616,7 @@
 				<param name="Материал каркаса">МДФ, Бук</param>
 				<param name="Цвет"> дуб вотан/черный/вотан</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">20</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">20</warehouse></stock></offer>
 			<offer id="4630216195120" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>6133</price>
@@ -11657,7 +11658,7 @@
 				<param name="Материал каркаса">Дерево, МДФ, металл</param>
 				<param name="Цвет"> металлик/слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">28</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">28</warehouse></stock></offer>
 			<offer id="4630216195144" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/berzhe-3-na-kolesah</url>
 				<price>16394</price>
@@ -11706,7 +11707,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет"> белый ясень</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4630216195175" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>10953</price>
@@ -11755,7 +11756,7 @@
 				<param name="Материал каркаса">Стекло, МДФ, Металл</param>
 				<param name="Цвет">черный/дуб вотан</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">20</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">20</warehouse></stock></offer>
 			<offer id="4630216195182" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>5136</price>
@@ -11802,7 +11803,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4630216195212" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>13119</price>
@@ -11845,7 +11846,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">белый/серебро, Яра даймонд серый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4630216195229" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>13119</price>
@@ -11888,7 +11889,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">слоновая кость/золото, Призма бежевый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">40</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">40</warehouse></stock></offer>
 			<offer id="4630216195236" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>12061</price>
@@ -11932,7 +11933,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">орех, Призма шоколад</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4630216195335" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-1</url>
 				<price>4283</price>
@@ -11989,7 +11990,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">черный/торос графит софт</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">72</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">72</warehouse></stock></offer>
 			<offer id="4630216195298" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>4853</price>
@@ -12036,7 +12037,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">черный элит/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4630216195304" available="true">
 				<url>https://mebelik.ru/podstavka-berzhe-12</url>
 				<price>17011</price>
@@ -12084,7 +12085,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216195311" available="true">
 				<url>https://mebelik.ru/podstavka-berzhe-12</url>
 				<price>13608</price>
@@ -12134,7 +12135,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4630216195434" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>2004</price>
@@ -12187,7 +12188,7 @@
 				<param name="Материал каркаса">Дерево</param>
 				<param name="Цвет">бежевый</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4630216195441" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>2507</price>
@@ -12240,7 +12241,7 @@
 				<param name="Материал каркаса">Дерево</param>
 				<param name="Цвет">бежевый</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216195472" available="true">
 				<price>4530</price>
 				<currencyId>RUR</currencyId>
@@ -12290,7 +12291,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="4630216195489" available="true">
 				<price>4530</price>
 				<currencyId>RUR</currencyId>
@@ -12342,7 +12343,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">серый бетон/черный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="4630216195465" available="true">
 				<price>3482</price>
 				<currencyId>RUR</currencyId>
@@ -12386,7 +12387,7 @@
 				<param name="Материал каркаса">МДФ, Бук</param>
 				<param name="Цвет">дуб вотан/вотан</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4630216195458" available="true">
 				<price>3482</price>
 				<currencyId>RUR</currencyId>
@@ -12429,7 +12430,7 @@
 				<param name="Материал каркаса">МДФ, Бук</param>
 				<param name="Цвет">белый/белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="2102105000003" available="true">
 				<price>32556</price>
 				<currencyId>RUR</currencyId>
@@ -12471,7 +12472,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="2102067000004" available="true">
 				<price>25401</price>
 				<currencyId>RUR</currencyId>
@@ -12516,7 +12517,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4630216195571" available="true">
 				<price>8398</price>
 				<currencyId>RUR</currencyId>
@@ -12560,7 +12561,7 @@
 				<param name="Материал каркаса">МДФ, Шпон</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4630216195632" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>5443</price>
@@ -12613,7 +12614,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">дуб вотан/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">24</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">24</warehouse></stock></offer>
 			<offer id="4630216195397" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>5443</price>
@@ -12675,7 +12676,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">американский орех мокко/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">20</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">20</warehouse></stock></offer>
 			<offer id="4630216195595" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>4853</price>
@@ -12723,7 +12724,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">американский орех мокко/черный</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">38</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">38</warehouse></stock></offer>
 			<offer id="4630216195618" available="true">
 				<price>3482</price>
 				<currencyId>RUR</currencyId>
@@ -12762,7 +12763,7 @@
 				<param name="Материал каркаса">МДФ, Бук</param>
 				<param name="Цвет"> дуб вотан/черный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">40</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">40</warehouse></stock></offer>
 			<offer id="4630216195625" available="true">
 				<price>3482</price>
 				<currencyId>RUR</currencyId>
@@ -12807,7 +12808,7 @@
 				<param name="Материал каркаса">МДФ, Бук</param>
 				<param name="Цвет">американский орех мокко/мокко</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">35</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">35</warehouse></stock></offer>
 			<offer id="4630216195380" available="true">
 				<price>8398</price>
 				<currencyId>RUR</currencyId>
@@ -12865,7 +12866,7 @@
 				<param name="Материал каркаса">МДФ, Шпон</param>
 				<param name="Цвет">средне-коричневый</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">13</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">13</warehouse></stock></offer>
 			<offer id="4630216195670" available="true">
 				<price>2584</price>
 				<currencyId>RUR</currencyId>
@@ -12911,7 +12912,7 @@
 				<param name="Материал каркаса">МДФ, металл</param>
 				<param name="Цвет">нардо грей/серый бетон</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">49</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">49</warehouse></stock></offer>
 			<offer id="4630216195649" available="true">
 				<price>10610</price>
 				<currencyId>RUR</currencyId>
@@ -12955,7 +12956,7 @@
 				<param name="Материал каркаса">Дерево, МДФ</param>
 				<param name="Цвет">американский орех мокко/мокко</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">30</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">30</warehouse></stock></offer>
 			<offer id="4630216195656" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/duet-13n</url>
 				<price>9928</price>
@@ -13003,7 +13004,7 @@
 				<param name="Материал каркаса">МДФ, Бук</param>
 				<param name="Цвет">американский орех мокко/мокко</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4630216195663" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>4853</price>
@@ -13052,7 +13053,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">американский орех мокко/нардо грей</param>
 				<param name="Основной стиль">Лофт</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4630216195939" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>11707</price>
@@ -13091,7 +13092,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">венге, ткань китон 5</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4630216195755" available="true">
 				<price>7083</price>
 				<currencyId>RUR</currencyId>
@@ -13142,7 +13143,7 @@
 				<param name="Материал каркаса">ДСП</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4630216195946" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>11707</price>
@@ -13182,7 +13183,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">натуральный, ткань елон 10</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4630216195953" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>11707</price>
@@ -13221,7 +13222,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">орех, ткань елон 14</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4630216196011" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-1</url>
 				<price>4283</price>
@@ -13266,7 +13267,7 @@
 				<param name="Материал каркаса">МДФ, Металл</param>
 				<param name="Цвет">черный/торос графит софт</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">24</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">24</warehouse></stock></offer>
 			<offer id="4607130881736" available="true">
 				<url>https://mebelik.ru/berzhe-24-105</url>
 				<price>6022</price>
@@ -13310,7 +13311,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4607130881743" available="true">
 				<url>https://mebelik.ru/berzhe-24-90</url>
 				<price>6058</price>
@@ -13345,7 +13346,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4607130889787" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-25n</url>
 				<price>5960</price>
@@ -13392,7 +13393,7 @@
 				<param name="Материал каркаса">Дерево, МДФ, металл</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">77</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">77</warehouse></stock></offer>
 			<offer id="4607130889794" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-25n</url>
 				<price>5960</price>
@@ -13436,7 +13437,7 @@
 				<param name="Материал каркаса">Дерево, МДФ, металл</param>
 				<param name="Цвет">Средне-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">174</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">174</warehouse></stock></offer>
 			<offer id="4607130889817" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-22n</url>
 				<price>6519</price>
@@ -13478,7 +13479,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">Средне-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">20</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">20</warehouse></stock></offer>
 			<offer id="4607130885048" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/rober-3m</url>
 				<price>10792</price>
@@ -13517,7 +13518,7 @@
 				<param name="Материал каркаса">Стекло, Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4607130882146" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/d-10</url>
 				<price>7397</price>
@@ -13561,7 +13562,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Металл</param>
 				<param name="Цвет">металлик/ слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">53</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">53</warehouse></stock></offer>
 			<offer id="4607130881651" available="true">
 				<url>https://mebelik.ru/konsol-berzhe-20</url>
 				<price>15710</price>
@@ -13606,7 +13607,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">21</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">21</warehouse></stock></offer>
 			<offer id="4607130881644" available="true">
 				<url>https://mebelik.ru/berzhe-23</url>
 				<price>7329</price>
@@ -13654,7 +13655,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">77</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">77</warehouse></stock></offer>
 			<offer id="4607130886687" available="true">
 				<url>https://mebelik.ru/zerkalo-nastennoe-v-61n</url>
 				<price>7635</price>
@@ -13697,7 +13698,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет"> белый ясень/золото</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="2000003754182" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>10569</price>
@@ -13740,7 +13741,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">Грецкий орех, акация</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">78</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">78</warehouse></stock></offer>
 			<offer id="2000003753918" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>8093</price>
@@ -13781,7 +13782,7 @@
 				<param name="Материал каркаса">ЛМДФ</param>
 				<param name="Цвет">Белый, дуб светлый</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">34</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">34</warehouse></stock></offer>
 			<offer id="4607130112991" available="true">
 				<url>https://mebelik.ru/v-27n</url>
 				<price>8639</price>
@@ -13846,7 +13847,7 @@
 				<param name="Материал каркаса">Зеркало, Дерево</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4607130884102" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>4607</price>
@@ -13893,7 +13894,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">металлик/дуб сонома</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">22</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">22</warehouse></stock></offer>
 			<offer id="4607130884928" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3898</price>
@@ -13930,7 +13931,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">металлик/венге</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4607130884935" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3898</price>
@@ -13964,7 +13965,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">металлик/дуб сонома</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">17</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">17</warehouse></stock></offer>
 			<offer id="4607130885208" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3963</price>
@@ -14008,7 +14009,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">металлик/венге</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">29</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">29</warehouse></stock></offer>
 			<offer id="4607130885215" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3963</price>
@@ -14051,7 +14052,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет">металлик/дуб сонома</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">21</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">21</warehouse></stock></offer>
 			<offer id="4607130114698" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-26</url>
 				<price>11403</price>
@@ -14092,7 +14093,7 @@
 				<param name="Материал каркаса">Стекло, ДСП</param>
 				<param name="Цвет">графит темный U961/черное</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="2000003754366" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>11981</price>
@@ -14131,7 +14132,7 @@
 				<param name="Материал каркаса">ЛМДФ, Дерево</param>
 				<param name="Цвет">Белый, дуб светлый</param>
 				<param name="Основной стиль">Скандинавский</param>
-			<stock><warehouse id="1">14</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">14</warehouse></stock></offer>
 			<offer id="4607130880340" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>17315</price>
@@ -14178,7 +14179,7 @@
 				<param name="Материал каркаса">Стекло, МДФ, Шпон</param>
 				<param name="Цвет">Белый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4607130115107" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-22n</url>
 				<price>6519</price>
@@ -14220,7 +14221,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4607130880661" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-1</url>
 				<price>2980</price>
@@ -14258,7 +14259,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Серый бетон</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">39</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">39</warehouse></stock></offer>
 			<offer id="4607130880678" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/piko-4</url>
 				<price>3092</price>
@@ -14306,7 +14307,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Серый</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">88</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">88</warehouse></stock></offer>
 			<offer id="4607130116173" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3289</price>
@@ -14349,7 +14350,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">розовый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">32</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">32</warehouse></stock></offer>
 			<offer id="4607130116180" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3289</price>
@@ -14393,7 +14394,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">голубой</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">34</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">34</warehouse></stock></offer>
 			<offer id="4607130116197" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>3289</price>
@@ -14434,7 +14435,7 @@
 				<param name="Материал каркаса">Бук</param>
 				<param name="Цвет">слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">23</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">23</warehouse></stock></offer>
 			<offer id="4607130116296" available="true">
 				<price>3875</price>
 				<currencyId>RUR</currencyId>
@@ -14479,7 +14480,7 @@
 				<param name="Материал каркаса">Бук, МДФ</param>
 				<param name="Цвет">венге</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">18</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">18</warehouse></stock></offer>
 			<offer id="4607130116302" available="true">
 				<price>3875</price>
 				<currencyId>RUR</currencyId>
@@ -14519,7 +14520,7 @@
 				<param name="Материал каркаса">Бук, МДФ</param>
 				<param name="Цвет">средне-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">38</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">38</warehouse></stock></offer>
 			<offer id="4607130116319" available="true">
 				<price>3875</price>
 				<currencyId>RUR</currencyId>
@@ -14562,7 +14563,7 @@
 				<param name="Материал каркаса">Бук, МДФ</param>
 				<param name="Цвет">слоновая кость</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">25</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">25</warehouse></stock></offer>
 			<offer id="4607130116609" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>13542</price>
@@ -14602,7 +14603,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">белый/серебро, Маркус серебро</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">39</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">39</warehouse></stock></offer>
 			<offer id="4607130116623" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>11850</price>
@@ -14644,7 +14645,7 @@
 				<param name="Материал каркаса">Дерево, ППУ</param>
 				<param name="Цвет">орех, Арш оскар беж.</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">56</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">56</warehouse></stock></offer>
 			<offer id="4607130116777" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-21n</url>
 				<price>5960</price>
@@ -14691,7 +14692,7 @@
 				<param name="Материал каркаса">Бук, МДФ</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">89</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">89</warehouse></stock></offer>
 			<offer id="4607130881248" available="true">
 				<price>7952</price>
 				<currencyId>RUR</currencyId>
@@ -14726,7 +14727,7 @@
 				<param unit="месяцев" name="Гарантия">12</param>
 				<param name="Материал каркаса">Бук, МДФ, ППУ</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4607130880715" available="true">
 				<url>https://mebelik.ru/</url>
 				<price>6133</price>
@@ -14769,7 +14770,7 @@
 				<param name="Материал каркаса">Дерево, МДФ, металл</param>
 				<param name="Цвет"> чёрный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">70</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">70</warehouse></stock></offer>
 			<offer id="4607130888506" available="true">
 				<price>7001</price>
 				<currencyId>RUR</currencyId>
@@ -14809,7 +14810,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет"> черный</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">23</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">23</warehouse></stock></offer>
 			<offer id="4607130887523" available="true">
 				<price>7001</price>
 				<currencyId>RUR</currencyId>
@@ -14850,7 +14851,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">белый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">16</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">16</warehouse></stock></offer>
 			<offer id="4607130110928" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beautystyle-1</url>
 				<price>17315</price>
@@ -14890,7 +14891,7 @@
 				<param name="Материал каркаса">Стекло, МДФ, Шпон</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">24</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">24</warehouse></stock></offer>
 			<offer id="4607130889725" available="true">
 				<url>https://mebelik.ru/veshalki/kostyumnye-veshalki/v-25n</url>
 				<price>5960</price>
@@ -14937,7 +14938,7 @@
 				<param name="Материал каркаса">Дерево, МДФ, металл</param>
 				<param name="Цвет">слоновая кость </param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">38</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">38</warehouse></stock></offer>
 			<offer id="4607130881767" available="true">
 				<url>https://mebelik.ru/berzhe-23</url>
 				<price>7329</price>
@@ -14993,7 +14994,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет">белый ясень</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">45</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">45</warehouse></stock></offer>
 			<offer id="4607130882931" available="true">
 				<url>https://mebelik.ru/konsol-berzhe-20</url>
 				<price>15710</price>
@@ -15045,7 +15046,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">белый ясень</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">15</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">15</warehouse></stock></offer>
 			<offer id="4607130883020" available="true">
 				<url>https://mebelik.ru/berzhe-24-105</url>
 				<price>6022</price>
@@ -15089,7 +15090,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет"> белый ясень</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">21</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">21</warehouse></stock></offer>
 			<offer id="4607130883037" available="true">
 				<url>https://mebelik.ru/berzhe-24-90</url>
 				<price>6058</price>
@@ -15127,7 +15128,7 @@
 				<param name="Материал каркаса">Зеркало, МДФ</param>
 				<param name="Цвет"> белый ясень</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">20</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">20</warehouse></stock></offer>
 			<offer id="4607130883051" available="true">
 				<url>https://mebelik.ru/konsol-berzhe-21</url>
 				<price>22572</price>
@@ -15174,7 +15175,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет"> темно-коричневый</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">19</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">19</warehouse></stock></offer>
 			<offer id="4607130887745" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/beauty-style-10</url>
 				<price>15247</price>
@@ -15212,7 +15213,7 @@
 				<param name="Материал каркаса">Бук, МДФ, Стекло</param>
 				<param name="Цвет">Венге</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">24</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">24</warehouse></stock></offer>
 			<offer id="4607130880241" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-12</url>
 				<price>10187</price>
@@ -15266,7 +15267,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">20</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">20</warehouse></stock></offer>
 			<offer id="4607130880265" available="true">
 				<url>https://mebelik.ru/veshalki/obshchestvennye-veshalki/m-13</url>
 				<price>5498</price>
@@ -15307,7 +15308,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Черный</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">40</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">40</warehouse></stock></offer>
 			<offer id="4607130882139" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/d-1</url>
 				<price>9904</price>
@@ -15353,7 +15354,7 @@
 				<param name="Материал каркаса">ЛМДФ, Металл</param>
 				<param name="Цвет"> металлик/ венге</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">12</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">12</warehouse></stock></offer>
 			<offer id="4607130886243" available="true">
 				<url>https://mebelik.ru/stoly/zhurnalnye-stoliki/ovaciya-m</url>
 				<price>22214</price>
@@ -15392,7 +15393,7 @@
 				<param name="Материал каркаса">МДФ</param>
 				<param name="Цвет">слоновая кость/золото</param>
 				<param name="Основной стиль">Классика</param>
-			<stock><warehouse id="1">11</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">11</warehouse></stock></offer>
 			<offer id="4607130880098" available="true">
 				<url>https://mebelik.ru/veshalki/napolnye-veshalki/m-10</url>
 				<price>3371</price>
@@ -15442,7 +15443,7 @@
 				<param name="Материал каркаса">Металл</param>
 				<param name="Цвет">Металлик</param>
 				<param name="Основной стиль">Техно</param>
-			<stock><warehouse id="1">83</warehouse></stock></offer>
+			<stock><warehouse id="01a283ed-6762-70c5-8478-9eded0178afb">83</warehouse></stock></offer>
 			</offers>
 	</shop>
 </yml_catalog>
